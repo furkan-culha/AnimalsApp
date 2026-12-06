@@ -1,27 +1,66 @@
-🐾 Find Your Pet / Evcil Hayvanını Bul
-💡 Proje Hakkında
-Bu proje, bir evcil hayvan sahiplendirme veya kayıp/buluntu ilan platformunun ön yüzünü (frontend) temsil etmektedir. Kullanıcıların kolayca evcil hayvan ilanlarını görebileceği, arayabileceği ve yönetebileceği modern bir arayüz sunar.
+# 🐾 Find Your Pet – Evcil Hayvanını Bul
 
-## Ekran Görüntüsü
+Find Your Pet, evcil hayvan sahiplendirme ve kayıp/buluntu ilanlarının görüntülenebildiği bir platformun frontend projesidir. React, Vite ve Tailwind CSS kullanılarak geliştirilmiştir. Kullanıcıların evcil hayvan ilanlarını kolayca keşfedebileceği ve kendi ilanlarını yönetebileceği modern bir arayüz sunar.
+
+## 📸 Ekran Görüntüsü
 
 ![](./animalsApp.gif)
 
-✨ Özellikler
-İlan Görüntüleme: Mevcut evcil hayvan ilanlarını (kedi, köpek, kuş vb.) listeler.
+## 🚀 Özellikler
 
-İlan Detayları: İlanlarda hayvanın adı, türü, şehri ve durumu (örneğin, sahiplenilmeyi bekliyor) gibi temel bilgiler bulunur.
+- **İlan Görüntüleme:** Kedi, köpek, kuş gibi farklı evcil hayvanlara ait ilanların listelenmesi.
+- **İlan Detayları:** Hayvanın adı, türü, bulunduğu şehir ve ilan durumu gibi bilgilerin görüntülenmesi.
+- **İlan Yönetimi:** Kullanıcıların kendi ilanlarını düzenleyebilmesi ve silebilmesi.
+- **Silme İşlemi:** İlan silme işleminin çöp kutusu ikonu üzerinden gerçekleştirilmesi.
+- **Modern Arayüz:** Sade ve kullanıcı dostu tasarım.
+- **Responsive Tasarım:** Farklı ekran boyutlarına uyum sağlayan arayüz.
 
-İlan Yönetimi: Kullanıcıların kendi ilanlarını düzenleme veya silme (kırmızı çöp kutusu ikonu ile gösterilen) imkanı.
+## 🛠️ Kullanılan Teknolojiler
 
-Modern Arayüz: Sade ve kullanıcı dostu bir tasarıma sahiptir.
+| Teknoloji | Kullanım Amacı |
+|---|---|
+| React | Kullanıcı arayüzünün geliştirilmesi |
+| Vite | Geliştirme ortamı ve derleme |
+| Tailwind CSS | Stil yönetimi ve responsive tasarım |
 
-Duyarlı Tasarım (Responsive Design): Farklı cihaz boyutlarına uyum sağlayacak şekilde geliştirilmiştir (gerekirse ekleyin).
+## 🧩 Temel Uygulama Yapısı
 
-🛠️ Kullanılan Teknolojiler
-Projenin ön yüzü (frontend) aşağıdaki teknolojiler kullanılarak geliştirilmiştir:
+- **İlan Listeleme:** Mevcut evcil hayvan ilanlarının görüntülenmesi.
+- **İlan Bilgileri:** Hayvanlara ait temel bilgilerin kartlar üzerinde sunulması.
+- **İlan Yönetimi:** İlanların düzenlenmesi ve silinmesi için arayüz işlemleri.
 
-React: Kullanıcı arayüzünü oluşturmak için ana JavaScript kütüphanesi.
+## 🎨 Tasarım Yaklaşımı
 
-Vite: Hızlı geliştirme ortamı ve modern build aracı olarak kullanılmıştır.
+- Sade ve anlaşılır kullanıcı arayüzü.
+- İlanların kolayca incelenmesini sağlayan kart yapısı.
+- Kullanıcı deneyimini ön planda tutan düzen.
+- Farklı cihazlarda kullanılabilecek responsive tasarım.
 
-Tailwind CSS: Hızla özel tasarımlar oluşturmak için yardımcı olan bir CSS framework'ü.
+## ⚙️ Kurulum
+
+1. Projeyi bilgisayarınıza klonlayın:
+
+   ```bash
+   git clone https://github.com/furkan-culha/AnimalsApp.git
+   ```
+
+2. Proje klasörüne girin:
+
+   ```bash
+   cd AnimalsApp
+   ```
+
+3. Gerekli paketleri yükleyin:
+
+   ```bash
+   npm install
+   ```
+
+4. Geliştirme sunucusunu başlatın:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Terminalde belirtilen yerel adres üzerinden uygulamayı görüntüleyin.
+
